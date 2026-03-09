@@ -1,0 +1,7 @@
+com.example.fpp.app-resValues-0 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\build\generated\res\resValues\debug
+com.example.fpp.app-updated_navigation_xml-1 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\build\generated\updated_navigation_xml\debug
+com.example.fpp.app-packageDebugResources-2 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.fpp.app-packageDebugResources-3 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.fpp.app-debug-4 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.fpp.app-debug-5 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\debug\res
+com.example.fpp.app-main-6 C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\res

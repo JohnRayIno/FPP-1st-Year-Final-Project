@@ -1,0 +1,371 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:2:1-32:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f51a7543c5c8c0b8ffdef7d73fbfd2e2\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c8d3bc35cb079f50990ba24672274ca9\workspace\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\618934e49e1b3938b07c8b77684ce641\workspace\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6ce9d55b92610901e926c6213fb03d42\workspace\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\df3ce81f6358137c6d6a7cd2812b25d4\workspace\transformed\navigation-compose-2.7.7\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-gif:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b00d52db0029e8bee3a4cfe97a092fb9\workspace\transformed\coil-gif-2.0.0-rc02\AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil-compose:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\af5d46e8dd62a333c608fcdfeb8c9f8b\workspace\transformed\coil-compose-2.0.0-rc02\AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil-compose-base:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\037151477a3a9f8d8fe398b558092890\workspace\transformed\coil-compose-base-2.0.0-rc02\AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\286d9a740de42fd797df9aca18b80eb2\workspace\transformed\coil-2.0.0-rc02\AndroidManifest.xml:2:1-9:12
+MERGED from [io.coil-kt:coil-base:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\dcf6e0bfc0efff806cf68132e0802554\workspace\transformed\coil-base-2.0.0-rc02\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.28.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\aa348dc3914434aeef37e70d47d7f728\workspace\transformed\accompanist-drawablepainter-0.28.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\efa3f5e1eaec24152d649ea9e12eee7a\workspace\transformed\material3-1.1.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c1559f576105f73fd4eac5ff9498bdae\workspace\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\3c26d1e6b78d3e09521a515ccf04113c\workspace\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\1a808aa70296814ef5266af1196a0220\workspace\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\11643d64615db4defc6ace3f9c5c052c\workspace\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c4edb7b462d3d948e7a9bfe6886dc423\workspace\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\cf1cef68229bf47155aa7a6a36075389\workspace\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6bfb0d82a142fa9520e26b9b1ccac806\workspace\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\576ab992298b5884df850f33bfcd03ec\workspace\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c5a8d4c954ab40073dda0d0af27a24ca\workspace\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\493723b625b1a943e8a9c2e3de6734b5\workspace\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\54db89bad23685a73cfc21da3e326488\workspace\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5d6729cd85c61ad19669940d5374c043\workspace\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\896fa97d59fa326d2a4ce6dbfd4bf9ef\workspace\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b288652cd2575e514fbf949acb492904\workspace\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f3c65a583473921ca61bcff8d95f151a\workspace\transformed\activity-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\4589eb0d50d7e07005fc8f0b64fd0143\workspace\transformed\activity-ktx-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ba4dde1e69f9f579c2c101e41d4ad656\workspace\transformed\activity-compose-1.9.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\40a20b1a9acd9b8ae718d133dc552f94\workspace\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\079b203f89cada411ad07bdebcda1c16\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ed3f8a9dfa8e9751efb81e23bca7bf88\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\4d84ca1e1efc87882500c023014bd1bc\workspace\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9920b1b42126d08bd942584982b2e4eb\workspace\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\2a44b438a250cd6128793b9fb1f2de8d\workspace\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f86fac6261a663e8c2859e1dac8e6f12\workspace\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c173c0345faa32e11d02e9b55d7a5eaa\workspace\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\333853d2c494d7a03b2c261e1bb22ca9\workspace\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\33b19b1032bb08fcaff250dce1434459\workspace\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.4.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\70b04073fbc4bfeae0b5dd506f0bb00f\workspace\transformed\appcompat-resources-1.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b3036b443a750a5095930874966ea64d\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5f0132007db9e38892a5e4424817b102\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\75bea024976ae77728a6eca34e9a5da4\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d12f068c4429a5773dd44ccbff717b87\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5abaa0815bc5efb7b4dc92fdbb90dbe7\workspace\transformed\core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\58bc27c4799b158d277f52936c0f36f6\workspace\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\08719a05a7ac1937a6904dca27dacb84\workspace\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\1ebccfbbaad0cfc13be22a6bd903df06\workspace\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\adb77ff5b0fdcac7894decefee14dbde\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.3] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\bd30d99dc0fd93a0cac5986b228df92c\workspace\transformed\exifinterface-1.3.3\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\de34a06f1d2943611174201ab6edac28\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ea34f8e5ea34bff82e5f4cbd0931b259\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\80e9a778d17a9887b77643df68f15fd5\workspace\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+	package
+		INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:5:5-30:19
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:5:5-30:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\adb77ff5b0fdcac7894decefee14dbde\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\adb77ff5b0fdcac7894decefee14dbde\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:11:9-54
+	tools:targetApi
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:14:9-29
+	android:icon
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:13:9-41
+	android:dataExtractionRules
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:7:9-65
+activity#com.example.fpp.MainActivity
+ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:15:9-29:20
+	android:screenOrientation
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:21:13-50
+	android:label
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:18:13-45
+	android:exported
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:17:13-36
+	android:configChanges
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:22:13-59
+	android:theme
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:19:13-45
+	android:name
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:16:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:24:13-28:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:25:17-69
+	android:name
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:25:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml:27:27-74
+uses-sdk
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f51a7543c5c8c0b8ffdef7d73fbfd2e2\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f51a7543c5c8c0b8ffdef7d73fbfd2e2\workspace\transformed\navigation-common-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c8d3bc35cb079f50990ba24672274ca9\workspace\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c8d3bc35cb079f50990ba24672274ca9\workspace\transformed\navigation-runtime-2.7.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\618934e49e1b3938b07c8b77684ce641\workspace\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\618934e49e1b3938b07c8b77684ce641\workspace\transformed\navigation-common-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6ce9d55b92610901e926c6213fb03d42\workspace\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6ce9d55b92610901e926c6213fb03d42\workspace\transformed\navigation-runtime-ktx-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\df3ce81f6358137c6d6a7cd2812b25d4\workspace\transformed\navigation-compose-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\df3ce81f6358137c6d6a7cd2812b25d4\workspace\transformed\navigation-compose-2.7.7\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-gif:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b00d52db0029e8bee3a4cfe97a092fb9\workspace\transformed\coil-gif-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-gif:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b00d52db0029e8bee3a4cfe97a092fb9\workspace\transformed\coil-gif-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-compose:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\af5d46e8dd62a333c608fcdfeb8c9f8b\workspace\transformed\coil-compose-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-compose:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\af5d46e8dd62a333c608fcdfeb8c9f8b\workspace\transformed\coil-compose-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-compose-base:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\037151477a3a9f8d8fe398b558092890\workspace\transformed\coil-compose-base-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-compose-base:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\037151477a3a9f8d8fe398b558092890\workspace\transformed\coil-compose-base-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\286d9a740de42fd797df9aca18b80eb2\workspace\transformed\coil-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\286d9a740de42fd797df9aca18b80eb2\workspace\transformed\coil-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-base:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\dcf6e0bfc0efff806cf68132e0802554\workspace\transformed\coil-base-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [io.coil-kt:coil-base:2.0.0-rc02] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\dcf6e0bfc0efff806cf68132e0802554\workspace\transformed\coil-base-2.0.0-rc02\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.28.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\aa348dc3914434aeef37e70d47d7f728\workspace\transformed\accompanist-drawablepainter-0.28.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.28.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\aa348dc3914434aeef37e70d47d7f728\workspace\transformed\accompanist-drawablepainter-0.28.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\efa3f5e1eaec24152d649ea9e12eee7a\workspace\transformed\material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\efa3f5e1eaec24152d649ea9e12eee7a\workspace\transformed\material3-1.1.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c1559f576105f73fd4eac5ff9498bdae\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c1559f576105f73fd4eac5ff9498bdae\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\3c26d1e6b78d3e09521a515ccf04113c\workspace\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\3c26d1e6b78d3e09521a515ccf04113c\workspace\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\1a808aa70296814ef5266af1196a0220\workspace\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\1a808aa70296814ef5266af1196a0220\workspace\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\11643d64615db4defc6ace3f9c5c052c\workspace\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\11643d64615db4defc6ace3f9c5c052c\workspace\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c4edb7b462d3d948e7a9bfe6886dc423\workspace\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c4edb7b462d3d948e7a9bfe6886dc423\workspace\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\cf1cef68229bf47155aa7a6a36075389\workspace\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\cf1cef68229bf47155aa7a6a36075389\workspace\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6bfb0d82a142fa9520e26b9b1ccac806\workspace\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6bfb0d82a142fa9520e26b9b1ccac806\workspace\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\576ab992298b5884df850f33bfcd03ec\workspace\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\576ab992298b5884df850f33bfcd03ec\workspace\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c5a8d4c954ab40073dda0d0af27a24ca\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c5a8d4c954ab40073dda0d0af27a24ca\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\493723b625b1a943e8a9c2e3de6734b5\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\493723b625b1a943e8a9c2e3de6734b5\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\54db89bad23685a73cfc21da3e326488\workspace\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\54db89bad23685a73cfc21da3e326488\workspace\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5d6729cd85c61ad19669940d5374c043\workspace\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5d6729cd85c61ad19669940d5374c043\workspace\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\896fa97d59fa326d2a4ce6dbfd4bf9ef\workspace\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\896fa97d59fa326d2a4ce6dbfd4bf9ef\workspace\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b288652cd2575e514fbf949acb492904\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b288652cd2575e514fbf949acb492904\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f3c65a583473921ca61bcff8d95f151a\workspace\transformed\activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f3c65a583473921ca61bcff8d95f151a\workspace\transformed\activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\4589eb0d50d7e07005fc8f0b64fd0143\workspace\transformed\activity-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\4589eb0d50d7e07005fc8f0b64fd0143\workspace\transformed\activity-ktx-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ba4dde1e69f9f579c2c101e41d4ad656\workspace\transformed\activity-compose-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ba4dde1e69f9f579c2c101e41d4ad656\workspace\transformed\activity-compose-1.9.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\40a20b1a9acd9b8ae718d133dc552f94\workspace\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\40a20b1a9acd9b8ae718d133dc552f94\workspace\transformed\lifecycle-livedata-core-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\079b203f89cada411ad07bdebcda1c16\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\079b203f89cada411ad07bdebcda1c16\workspace\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ed3f8a9dfa8e9751efb81e23bca7bf88\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ed3f8a9dfa8e9751efb81e23bca7bf88\workspace\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\4d84ca1e1efc87882500c023014bd1bc\workspace\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\4d84ca1e1efc87882500c023014bd1bc\workspace\transformed\lifecycle-viewmodel-savedstate-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9920b1b42126d08bd942584982b2e4eb\workspace\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9920b1b42126d08bd942584982b2e4eb\workspace\transformed\lifecycle-viewmodel-ktx-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\2a44b438a250cd6128793b9fb1f2de8d\workspace\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\2a44b438a250cd6128793b9fb1f2de8d\workspace\transformed\lifecycle-viewmodel-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f86fac6261a663e8c2859e1dac8e6f12\workspace\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\f86fac6261a663e8c2859e1dac8e6f12\workspace\transformed\lifecycle-runtime-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c173c0345faa32e11d02e9b55d7a5eaa\workspace\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\c173c0345faa32e11d02e9b55d7a5eaa\workspace\transformed\lifecycle-runtime-ktx-2.7.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\333853d2c494d7a03b2c261e1bb22ca9\workspace\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\333853d2c494d7a03b2c261e1bb22ca9\workspace\transformed\lifecycle-viewmodel-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\33b19b1032bb08fcaff250dce1434459\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\33b19b1032bb08fcaff250dce1434459\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.4.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\70b04073fbc4bfeae0b5dd506f0bb00f\workspace\transformed\appcompat-resources-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.4.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\70b04073fbc4bfeae0b5dd506f0bb00f\workspace\transformed\appcompat-resources-1.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b3036b443a750a5095930874966ea64d\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b3036b443a750a5095930874966ea64d\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5f0132007db9e38892a5e4424817b102\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5f0132007db9e38892a5e4424817b102\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\75bea024976ae77728a6eca34e9a5da4\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\75bea024976ae77728a6eca34e9a5da4\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d12f068c4429a5773dd44ccbff717b87\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d12f068c4429a5773dd44ccbff717b87\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5abaa0815bc5efb7b4dc92fdbb90dbe7\workspace\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\5abaa0815bc5efb7b4dc92fdbb90dbe7\workspace\transformed\core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\58bc27c4799b158d277f52936c0f36f6\workspace\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\58bc27c4799b158d277f52936c0f36f6\workspace\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\08719a05a7ac1937a6904dca27dacb84\workspace\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\08719a05a7ac1937a6904dca27dacb84\workspace\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\1ebccfbbaad0cfc13be22a6bd903df06\workspace\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\1ebccfbbaad0cfc13be22a6bd903df06\workspace\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\adb77ff5b0fdcac7894decefee14dbde\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\adb77ff5b0fdcac7894decefee14dbde\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.3] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\bd30d99dc0fd93a0cac5986b228df92c\workspace\transformed\exifinterface-1.3.3\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.3] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\bd30d99dc0fd93a0cac5986b228df92c\workspace\transformed\exifinterface-1.3.3\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\de34a06f1d2943611174201ab6edac28\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\de34a06f1d2943611174201ab6edac28\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ea34f8e5ea34bff82e5f4cbd0931b259\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\ea34f8e5ea34bff82e5f4cbd0931b259\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\80e9a778d17a9887b77643df68f15fd5\workspace\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\80e9a778d17a9887b77643df68f15fd5\workspace\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+	android:targetSdkVersion
+		INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Blokoy\StudioProjects\FPP-1st-Year-Final-Project\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b6b0bd9d4a2379d1733d7802b96e206f\workspace\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b9f10887c6f44d54daaba1c57738d759\workspace\transformed\ui-test-manifest-1.5.1\AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\b73fa935a3c0f39ff59edbbc6f3a8347\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\d9cd9c09673af6c6dd52768d6a290b54\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\6912ca2a9057eb84529d4357f48a1d40\workspace\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.example.fpp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.example.fpp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\9b709a9493bd56a629ef840bc1fc31bb\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Blokoy\.gradle\caches\9.3.1\transforms\287800581661b24d0c22fb9eaac181e8\workspace\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92

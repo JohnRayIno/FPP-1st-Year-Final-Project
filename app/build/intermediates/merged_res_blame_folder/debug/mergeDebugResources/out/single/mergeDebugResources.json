@@ -1,0 +1,238 @@
+[
+    {
+        "merged": "com.example.fpp.app-debug-52:/font_honk_regular.ttf.flat",
+        "source": "com.example.fpp.app-main-54:/font/honk_regular.ttf"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_luffy.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/luffy.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_robin.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/robin.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/xml_backup_rules.xml.flat",
+        "source": "com.example.fpp.app-main-54:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_usopp.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/usopp.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_grad_list.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/grad_list.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_sanji.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/sanji.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_bg_1.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/bg_1.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/raw_winner.mp3.flat",
+        "source": "com.example.fpp.app-main-54:/raw/winner.mp3"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_def.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/def.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_zoro.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/zoro.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_gordon.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/gordon.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/font_arvo_bold.ttf.flat",
+        "source": "com.example.fpp.app-main-54:/font/arvo_bold.ttf"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_tf.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/tf.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_ice.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/ice.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_ic_play.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_chopper.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/chopper.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/raw_audio.mp3.flat",
+        "source": "com.example.fpp.app-main-54:/raw/audio.mp3"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_jimbie.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/jimbie.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_idol.png.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/idol.png"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_miku.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/miku.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/raw_gengz.mp3.flat",
+        "source": "com.example.fpp.app-main-54:/raw/gengz.mp3"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.fpp.app-main-54:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_brook.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/brook.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_ace.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/ace.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/font_arvo_regular.ttf.flat",
+        "source": "com.example.fpp.app-main-54:/font/arvo_regular.ttf"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_bg_3.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/bg_3.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_sabo.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/sabo.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_franky.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/franky.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/raw_game.mp3.flat",
+        "source": "com.example.fpp.app-main-54:/raw/game.mp3"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_winner.gif.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/winner.gif"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_nami.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/nami.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/raw_lose.mp3.flat",
+        "source": "com.example.fpp.app-main-54:/raw/lose.mp3"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/font_arvo_italic.ttf.flat",
+        "source": "com.example.fpp.app-main-54:/font/arvo_italic.ttf"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_marin.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/marin.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_paul.png.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/paul.png"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.fpp.app-main-54:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_snake.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/snake.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_itsuki.jpg.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/itsuki.jpg"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/layout_activity_main.xml.flat",
+        "source": "com.example.fpp.app-main-54:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.fpp.app-debug-52:/drawable_bg_2.xml.flat",
+        "source": "com.example.fpp.app-main-54:/drawable/bg_2.xml"
+    }
+]
